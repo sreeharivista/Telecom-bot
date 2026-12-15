@@ -1,0 +1,1164 @@
+JIO TELECOM
+KNOWLEDGE BASE & DATASET
+
+Prepaid • Recharge vouchers • Data • 5G • Postpaid • JioFiber • Support • FAQs
+
+Research snapshot: 15 December 2026 | India
+
+Document purpose
+
+This document is a structured, large-scope reference dataset about Reliance Jio services in India. It is suitable as starter knowledge content for a telecom customer-support chatbot, retrieval-augmented generation (RAG) demo, FAQ search engine, help-desk prototype, or academic project.
+
+Important: tariff amounts, pack benefits, OTT bundles, availability, and terms can change. Some offers may be circle-, customer-, device-, or channel-specific. Treat the Jio website and MyJio app as the live source of truth before making a recharge or promising a benefit. This is an independent dataset compiled from public Jio pages; it is not an official Jio publication.
+
+Contents
+
+1. Company and service overview
+
+2. Prepaid recharge plan catalogue (verified examples)
+
+3. Recharge voucher and add-on categories
+
+4. True 5G eligibility and usage
+
+5. Postpaid and JioFiber overview
+
+6. Recharge channels and payment
+
+7. Account, SIM, number and service management
+
+8. International roaming, ISD and in-flight services
+
+9. Troubleshooting knowledge base
+
+10. Customer-support FAQ dataset
+
+11. Structured sample records for chatbot/RAG ingestion
+
+12. Glossary and source register
+
+1. Company and service overview
+
+Reliance Jio is an Indian digital connectivity provider. Its consumer-facing ecosystem includes mobile prepaid and postpaid services, 4G/5G connectivity, home broadband through JioFiber, entertainment and digital applications, international roaming, ISD calling, and related devices/services.
+
+Dataset field
+
+Description
+
+operator_name
+
+Reliance Jio / Jio
+
+market
+
+India
+
+mobile_access
+
+4G LTE and 5G, subject to device, plan, spectrum and coverage
+
+consumer_segments
+
+Prepaid mobile, postpaid mobile, home broadband, feature-phone users, travellers
+
+self_service_channels
+
+MyJio app and Jio.com
+
+retail_channels
+
+Jio Stores/Jio Centres, authorised retailers and other supported recharge outlets
+
+official_plan_catalogue
+
+https://www.jio.com/selfcare/plans/
+
+official_help_centre
+
+https://www.jio.com/help/faq/mobile/
+
+official_recharge_portal
+
+https://www.jio.com/selfcare/recharge/
+
+2. Prepaid recharge plan catalogue
+
+The following are examples displayed in Jio's public prepaid catalogue at the research snapshot. They are not a guarantee that every number or circle will see the same offer. Check the selected mobile number in MyJio/Jio.com for the exact currently purchasable plan and its complete benefits.
+
+Price shown
+
+Validity
+
+Plan family
+
+Displayed benefit summary
+
+₹147
+
+22 days
+
+Voice-only plan
+
+Unlimited voice; data/SMS benefits should be checked in the live listing
+
+₹177
+
+28 days
+
+Voice-only plan
+
+Unlimited voice; check current detailed terms
+
+₹196
+
+30 days
+
+Voice-only plan
+
+Unlimited voice; check current detailed terms
+
+₹197
+
+Calendar month
+
+Voice-only plan
+
+Unlimited voice; check current detailed terms
+
+₹448
+
+84 days
+
+Voice-only plan
+
+Unlimited voice; listed with additional bundled benefits; verify details
+
+₹1,748
+
+336 days
+
+Voice-only plan
+
+Unlimited voice; listed with additional bundled benefits; verify details
+
+₹319
+
+Calendar month
+
+Daily-data plan
+
+1.5 GB/day; verify voice, SMS and bundled benefits
+
+₹339
+
+Calendar month
+
+Daily-data plan
+
+1.5 GB/day plus ₹14.95 monetary talktime as shown in catalogue
+
+₹355
+
+30 days
+
+Data allowance plan
+
+25 GB total data
+
+₹365
+
+30 days
+
+Data allowance plan
+
+25 GB total data plus ₹7.47 monetary talktime as shown in catalogue
+
+₹349
+
+28 days
+
+True 5G eligible daily-data plan
+
+2 GB/day and Unlimited 5G benefit subject to eligibility
+
+₹449
+
+28 days
+
+High daily-data plan
+
+3 GB/day and Unlimited 5G benefit shown in catalogue
+
+₹629
+
+56 days
+
+Daily-data plan
+
+2 GB/day and Unlimited 5G benefit shown in catalogue
+
+₹719
+
+70 days
+
+Daily-data plan
+
+2 GB/day and Unlimited 5G benefit shown in catalogue
+
+₹749
+
+72 days
+
+Daily-data plan
+
+2 GB/day plus 20 GB extra data; Unlimited 5G benefit shown
+
+₹899
+
+90 days
+
+Daily-data plan
+
+2 GB/day plus 20 GB extra data; Unlimited 5G benefit shown
+
+₹999
+
+98 days
+
+Daily-data plan
+
+2 GB/day and Unlimited 5G benefit shown
+
+₹1,029
+
+84 days
+
+Daily-data/OTT plan
+
+2 GB/day and Unlimited 5G benefit shown; Amazon Prime benefit is advertised
+
+₹3,599
+
+365 days
+
+Annual plan
+
+2.5 GB/day and Unlimited 5G benefit shown; Amazon Prime benefit advertised
+
+₹3,999
+
+365 days
+
+Annual plan
+
+Unlimited 4G and 5G data shown in catalogue; confirm fair-use/plan conditions
+
+2.1 Data packs and special packs
+
+Example price
+
+Validity
+
+Displayed data
+
+Category / note
+
+₹55
+
+3 days
+
+3 GB
+
+Short validity data pack
+
+₹77
+
+5 days
+
+3 GB
+
+Entertainment/data pack example shown in catalogue
+
+₹111
+
+28 days
+
+5 GB
+
+Flexi Youth and Gaming pack
+
+₹149
+
+30 days
+
+10 GB
+
+JioHotstar data pack label appears in catalogue; verify the exact bundle
+
+₹200
+
+28 days
+
+30 GB
+
+Special data/entertainment offer shown in catalogue
+
+₹50
+
+28 days
+
+Unlimited night data
+
+Night-data pack shown in catalogue; check usage window and terms
+
+₹500
+
+28 days
+
+2 GB/day + Unlimited 5G
+
+Mega Content Plan label with multiple OTT benefits; check exact apps and terms
+
+Data add-ons are generally intended to supplement an eligible active base plan. The exact activation, queueing, validity and consumption order can depend on the voucher. A data add-on does not automatically replace a service-validity/base plan.
+
+3. Recharge voucher and add-on categories
+
+Voucher category
+
+Purpose
+
+Typical benefit
+
+Important checks
+
+Unlimited voice / daily data
+
+Main prepaid plan
+
+Voice, data, SMS and service validity bundled together
+
+Confirm daily quota, validity, 5G eligibility and OTT inclusions
+
+Voice-only voucher
+
+Calling-focused plan
+
+Unlimited voice benefit; catalogue examples include 22, 28, 30, 84 and 336-day options
+
+Do not assume data or SMS are included
+
+Data add-on / booster
+
+Extra data
+
+Adds a specified data allowance or special data benefit
+
+Check whether an active base plan is required and when validity begins
+
+Top-up voucher
+
+Talktime balance
+
+Adds monetary balance for chargeable usage
+
+Not the same as a daily-data unlimited plan
+
+ISD pack
+
+International calling
+
+Minute bundles for selected overseas destinations
+
+Destination list, minutes and validity are pack-specific
+
+International roaming pack
+
+Travel connectivity
+
+Voice, SMS and/or data while abroad
+
+Country coverage and pack validity vary
+
+In-flight pack
+
+Air travel connectivity
+
+Connectivity on supported airlines/aircraft/routes
+
+Service depends on airline and aircraft support
+
+4G feature-phone plan/add-on
+
+Feature-phone users
+
+Plans designed for supported Jio feature-phone devices
+
+Device and SIM compatibility apply
+
+OTT/entertainment bundle
+
+Streaming content
+
+May include access to named OTT services or content apps
+
+Eligibility, activation and subscription duration vary
+
+JioSaavn Pro
+
+Music subscription
+
+Dedicated music subscription category appears in Jio plan catalogue
+
+Check current price and included duration in live catalogue
+
+JioLink
+
+JioLink service
+
+Separate recharge category for JioLink users
+
+Use the JioLink-specific recharge path
+
+3.1 Voucher selection workflow
+
+Identify whether the customer is prepaid mobile, postpaid, JioPhone/feature-phone, JioLink or JioFiber.
+
+Ask what is needed: service validity, calling, daily data, extra data, talktime, OTT, ISD or roaming.
+
+Check the customer's number/device and the live plan catalogue.
+
+Compare total data versus daily data, validity, voice/SMS limits and any fair-use policy.
+
+Check whether the pack is standalone or requires an active base plan.
+
+Confirm the final amount and benefits on the payment screen before completing recharge.
+
+After payment, verify the transaction status and active plan in MyJio.
+
+4. Jio True 5G eligibility and usage
+
+Jio's current FAQ says prepaid customers need an eligible plan of ₹349 or above offering 2 GB/day to avail the Unlimited 5G Data benefit. The customer must also use a 5G-compatible device and be within Jio True 5G coverage. The presence of a 5G handset alone does not guarantee the benefit.
+
+Eligibility factor
+
+Knowledge-base answer
+
+Plan
+
+Eligible prepaid plan of ₹349 or above with 2 GB/day, according to Jio's FAQ snapshot
+
+Handset
+
+5G-compatible device with supported bands/software
+
+Coverage
+
+Customer must be in a Jio True 5G coverage area
+
+Network indicator
+
+Phone should connect to Jio 5G where available; indicator alone is not proof of unlimited benefit
+
+If benefit is missing
+
+Check active plan, device settings, coverage, software and MyJio plan benefits
+
+Policy caution
+
+Do not promise unlimited 5G to every prepaid plan or every location
+
+5. Postpaid and JioFiber overview
+
+5.1 Postpaid
+
+Jio postpaid plans are billed on a recurring cycle rather than being treated as ordinary prepaid top-ups. Customers should review the current postpaid catalogue for monthly rental, data allowance, voice/SMS benefits, family add-on rules, OTT inclusions, taxes, billing date, payment due date and late-payment consequences.
+
+Official postpaid catalogue: https://www.jio.com/selfcare/plans/mobility/postpaid-plans-list/
+
+5.2 JioFiber
+
+JioFiber is Jio's fixed home broadband service. Jio's public page groups plans into monthly, semi-annual and annual durations, and describes speed bands including 30–100 Mbps, 100–300 Mbps and 300–1000 Mbps. The page advertises entry-level plans starting at ₹399 and the next band starting at ₹699; exact plan price, taxes, OTT benefits, installation charges, router terms and availability must be checked by address.
+
+JioFiber topic
+
+Customer information to capture
+
+Service address
+
+Full installation address and PIN code
+
+Plan duration
+
+Monthly, semi-annual or annual
+
+Speed
+
+Advertised Mbps and any plan-specific conditions
+
+Data policy
+
+Monthly data allowance/FUP and post-quota speed, if applicable
+
+Equipment
+
+Router/ONT ownership, deposit or return conditions
+
+Installation
+
+Installation fee, eligibility, appointment and feasibility
+
+OTT
+
+Exact apps, activation process and subscription duration
+
+Support
+
+Connection status, LOS/PON indicators, Wi-Fi name, router model
+
+6. Recharge channels and payment
+
+Channel
+
+Typical process
+
+Support notes
+
+MyJio app
+
+Open app → select mobile number/account → Recharge → choose plan → pay
+
+Use the correct account/number; check plan details before payment
+
+Jio.com
+
+Open online recharge portal → enter Jio mobile number → browse plans → select and pay
+
+Official online recharge portal
+
+Jio Store/Jio Centre
+
+Visit a Jio retail/service location and request recharge or assistance
+
+Carry the relevant mobile number/account details
+
+Authorised retailer
+
+Provide the correct mobile number and chosen voucher
+
+Ask for confirmation/receipt; verify recharge status
+
+Supported payment methods
+
+Payment methods displayed at checkout may include cards, net banking and supported wallets/UPI options
+
+Available methods can vary by channel and transaction
+
+Recharge portal: https://www.jio.com/selfcare/recharge/
+
+Jio's Data Add-On FAQ states that data add-ons can be purchased through Quick Recharge, MyJio, Jio.com and supported retail outlets; the FAQ also lists card, net-banking and wallet payment options.
+
+7. Account, SIM, number and service management
+
+Topic
+
+Knowledge-base response
+
+New SIM / onboarding
+
+Customer identity verification and eligibility requirements apply. Follow the official KYC process at an authorised channel.
+
+SIM activation
+
+Activation timing can vary. Follow the activation instructions provided with the SIM and check service status.
+
+SIM replacement
+
+Visit an authorised Jio service point with required identity documents; exact requirements may vary.
+
+Porting to Jio
+
+Mobile number portability is subject to eligibility, UPC and regulatory process. Check current Jio instructions.
+
+eSIM
+
+Supported device, account and activation conditions apply. Use Jio's current eSIM help instructions.
+
+Lost phone/SIM
+
+Request immediate assistance to block or suspend the SIM to reduce unauthorised use.
+
+Plan status
+
+Use MyJio to view active plan, upcoming plan, data balance and validity.
+
+Usage history
+
+Use the account's usage section where available; displayed history and detail may vary.
+
+JioTunes
+
+Jio advertises JioTunes for setting a caller tune through supported app/service flows.
+
+Autopay
+
+Jio promotes Autopay for eligible recurring payments; confirm mandate, amount and cancellation rules before enabling.
+
+8. International roaming, ISD and in-flight services
+
+International roaming (IR) is used when a Jio customer travels outside India and connects to a partner network. Jio's FAQ describes prepaid IR pack durations including 1, 2, 7, 10, 14, 21, 28 and 30 days, and says data-only packs are available for selected top countries. Coverage and benefits depend on the destination and selected pack.
+
+Service
+
+What it does
+
+Checks before travel
+
+International roaming pack
+
+Bundles eligible roaming usage abroad
+
+Destination country, partner network, validity, data, outgoing/incoming calls and SMS
+
+Pay-as-you-go roaming
+
+Usage charged at applicable standard roaming rates
+
+Rate for each service and destination; accidental data usage risk
+
+IR data-only pack
+
+Provides data allowance in selected countries
+
+Country eligibility, pack validity and data allowance
+
+ISD minute pack
+
+Provides calling minutes to selected international destinations
+
+Country list, included minutes, validity and exclusions
+
+In-flight connectivity
+
+Connectivity on supported flights
+
+Airline, aircraft, route, device settings and pack availability
+
+IR Wi-Fi calling
+
+Wi-Fi calling-related international roaming category
+
+Supported device, country, network and current terms
+
+Jio's FAQ says that after an IR prepaid pack expires, the IR service can remain active; subsequent roaming usage may be charged from prepaid balance at applicable rates. Customers should verify current rates and consider disabling data roaming when not needed.
+
+9. Troubleshooting knowledge base
+
+Issue / intent
+
+Suggested response / resolution
+
+No signal / no network
+
+Check Airplane mode, restart phone, reseat SIM if appropriate, confirm coverage and check for an outage. Test SIM in a compatible phone. Escalate if unresolved.
+
+Mobile data not working
+
+Confirm data is enabled, active plan/data balance exists, correct SIM is selected for mobile data, APN/network settings are correct and coverage is available.
+
+Slow internet
+
+Check signal strength, indoor location, congestion, device capability, 4G/5G mode and whether daily high-speed quota is exhausted.
+
+5G not appearing
+
+Confirm 5G handset and software, supported bands, 5G setting, eligible plan and local True 5G coverage.
+
+Unlimited 5G benefit missing
+
+Check plan eligibility (Jio FAQ snapshot: ₹349+ plan with 2 GB/day), device compatibility, coverage and MyJio benefit details.
+
+Calls failing
+
+Check network signal, active service validity, outgoing-call restrictions, VoLTE/device settings and whether the number is barred.
+
+SMS not sending
+
+Check plan/SMS entitlement, message centre/device settings, network, recipient number and any service restrictions.
+
+Recharge successful but benefits missing
+
+Check transaction status, active/upcoming plan and selected number. Allow for processing time; retain transaction ID and contact support if not updated.
+
+Recharge to wrong number
+
+Immediately contact the payment/recharge provider and Jio support with transaction reference. Reversal is not guaranteed.
+
+Payment debited but recharge failed
+
+Check transaction status and bank/payment app. Avoid repeated payment until status is clear; retain reference number.
+
+SIM not detected
+
+Restart device, inspect SIM tray, test SIM in another compatible device and request replacement if damaged.
+
+SIM lost or stolen
+
+Contact Jio immediately through official support/service channels to suspend/block the SIM and protect the account.
+
+JioFiber no internet
+
+Check router power, fibre cable, LOS/PON indicators, restart once, inspect app outage alerts and raise a service request.
+
+JioFiber slow Wi-Fi
+
+Compare speed near router and over Ethernet if available; reduce interference, reposition router and check connected devices.
+
+OTT benefit not activating
+
+Confirm the recharge includes that OTT benefit, correct app/account is used, activation steps are completed and subscription validity is active.
+
+International roaming not working
+
+Check IR activation, destination coverage, partner network selection, roaming settings, pack validity and balance.
+
+Autopay issue
+
+Review mandate status, bank/payment permissions, due date and whether the plan/account is eligible.
+
+10. Customer-support FAQ dataset
+
+Q001. What is Jio?
+
+Answer: Jio is an Indian connectivity and digital-services provider offering mobile, broadband and related digital services.
+
+Q002. Where can I see all Jio prepaid plans?
+
+Answer: Visit https://www.jio.com/selfcare/plans/ or open the MyJio app.
+
+Q003. How can I recharge my Jio number online?
+
+Answer: Use MyJio or the official Jio recharge portal at https://www.jio.com/selfcare/recharge/.
+
+Q004. Can I recharge another person's Jio number?
+
+Answer: Yes. Enter the recipient's correct Jio number and verify it carefully before payment.
+
+Q005. How do I check my current plan?
+
+Answer: Open MyJio and review the mobile account's plan or usage section.
+
+Q006. How do I check data balance?
+
+Answer: Use the MyJio app's usage/data balance section.
+
+Q007. What is plan validity?
+
+Answer: Validity is the period during which the plan's service benefits remain available, subject to its terms.
+
+Q008. What is a daily data plan?
+
+Answer: It provides a specified high-speed data quota per day, such as 1.5 GB/day or 2 GB/day.
+
+Q009. What happens after daily high-speed data is used?
+
+Answer: The speed or usage treatment follows the specific plan's fair-use terms. Check the plan details in MyJio.
+
+Q010. What is a data booster?
+
+Answer: A data add-on that supplies extra data, generally in addition to a base plan.
+
+Q011. Does a data booster replace my main recharge?
+
+Answer: Not necessarily. A data add-on is not the same as a service-validity plan; check its requirements.
+
+Q012. What is a top-up voucher?
+
+Answer: A voucher that adds monetary talktime balance for chargeable usage, rather than necessarily providing a full service plan.
+
+Q013. What is a voice-only plan?
+
+Answer: A plan focused on voice calling. Do not assume it includes data or SMS unless stated.
+
+Q014. Does every Jio plan include unlimited 5G?
+
+Answer: No. Unlimited 5G is subject to eligible plan, compatible device and Jio True 5G coverage.
+
+Q015. Which prepaid plan qualifies for unlimited 5G?
+
+Answer: Jio's FAQ snapshot says ₹349 or above with 2 GB/day, along with a compatible 5G phone and coverage.
+
+Q016. Can a 4G phone use Jio 5G?
+
+Answer: No. A 5G-compatible handset is required for 5G access.
+
+Q017. Why does my 5G phone show 4G?
+
+Answer: You may be outside 5G coverage, have an ineligible device/setting, or be using a plan/device configuration that does not connect to 5G.
+
+Q018. Can I buy extra data without a full recharge?
+
+Answer: Jio offers Data Add-On vouchers; check the current catalogue and base-plan requirements.
+
+Q019. Where can I buy a data add-on?
+
+Answer: Jio says through Quick Recharge, MyJio, Jio.com and supported Jio retail outlets.
+
+Q020. What payment methods can I use?
+
+Answer: Use the payment methods displayed at checkout; supported options can vary by channel.
+
+Q021. What is an annual plan?
+
+Answer: A prepaid plan with a longer validity period, commonly around a year, with benefits defined by the selected voucher.
+
+Q022. Are OTT subscriptions included in all plans?
+
+Answer: No. OTT benefits are plan-specific and may require activation using the relevant app/account.
+
+Q023. How do I activate an OTT benefit?
+
+Answer: Check the plan's benefit instructions in MyJio and follow the activation flow for the named service.
+
+Q024. What is JioFiber?
+
+Answer: JioFiber is Jio's home broadband service.
+
+Q025. How do I check JioFiber availability?
+
+Answer: Use Jio's website/app and enter the installation address or PIN code to check feasibility.
+
+Q026. Can I upgrade my JioFiber plan?
+
+Answer: Jio's Fiber page says existing users can upgrade by paying the balance amount, subject to the displayed process and terms.
+
+Q027. What JioFiber speeds are advertised?
+
+Answer: Jio's public page groups offerings into 30–100, 100–300 and 300–1000 Mbps bands; exact plans vary.
+
+Q028. What is postpaid?
+
+Answer: Postpaid service is billed on a recurring billing cycle rather than being recharged like prepaid service.
+
+Q029. What is international roaming?
+
+Answer: It allows a Jio customer to use supported partner networks while travelling abroad, subject to activation and rates/packs.
+
+Q030. Can I use only data while roaming?
+
+Answer: Jio's FAQ says data-only IR packs are available for selected top countries.
+
+Q031. How long are IR packs valid?
+
+Answer: Jio lists several durations, including 1, 2, 7, 10, 14, 21, 28 and 30 days; availability varies.
+
+Q032. Will roaming stop automatically when my IR pack expires?
+
+Answer: Jio's FAQ says the IR service remains active; further usage may be charged at applicable standard rates.
+
+Q033. What is an ISD pack?
+
+Answer: A voucher providing international calling minutes to selected destinations.
+
+Q034. What is an in-flight pack?
+
+Answer: A pack for connectivity on supported flights and aircraft.
+
+Q035. How can I set a JioTune?
+
+Answer: Use the supported JioTunes feature/app flow and select an available tune.
+
+Q036. What should I do if recharge is pending?
+
+Answer: Check MyJio and the payment provider's transaction status; keep the transaction ID and avoid duplicate payment until confirmed.
+
+Q037. What if I recharge the wrong number?
+
+Answer: Contact the payment channel and Jio support immediately with the transaction reference; reversal is not guaranteed.
+
+Q038. How do I report a network issue?
+
+Answer: Use MyJio support/help options or official Jio customer-care channels and provide location, time and issue details.
+
+Q039. What if my SIM is lost?
+
+Answer: Contact Jio promptly to suspend/block the SIM and request a replacement through an authorised channel.
+
+Q040. Can I port my number to Jio?
+
+Answer: Number portability is subject to current regulatory eligibility and Jio's port-in process.
+
+Q041. How do I contact Jio support?
+
+Answer: Use the Help/Support section in MyJio or the official Jio help centre: https://www.jio.com/help/faq/mobile/.
+
+Q042. Are the prices in this document guaranteed?
+
+Answer: No. They are a dated public-catalogue snapshot. Confirm the live offer for the specific number before purchase.
+
+Q043. Can plan benefits differ by circle?
+
+Answer: Yes. Availability and offers can vary by circle, customer, device and sales channel.
+
+Q044. Does unlimited voice mean every type of call is free?
+
+Answer: Not necessarily. Review the plan's exclusions, fair-use policy and special-number/roaming/ISD charges.
+
+Q045. Can I use a prepaid data voucher abroad?
+
+Answer: Do not assume domestic data vouchers work for roaming. Check the destination-specific IR pack and roaming rates.
+
+Q046. What is Autopay?
+
+Answer: An automatic payment arrangement for eligible recurring payments; review the mandate and cancellation conditions.
+
+Q047. What should I do if mobile internet is slow indoors?
+
+Answer: Move near a window/open area, check signal strength and compare performance at another location.
+
+Q048. Why is my daily data balance zero?
+
+Answer: The daily quota may have been consumed or the plan may have expired; check usage and validity in MyJio.
+
+Q049. Can I use a Jio SIM in any phone?
+
+Answer: Compatibility depends on device, supported network bands, SIM type and service requirements.
+
+Q050. Why is my recharge not visible?
+
+Answer: It may be pending or applied to another number/account. Verify the number and transaction reference, then contact support.
+
+11. Structured sample records for chatbot/RAG ingestion
+
+The following records demonstrate a simple JSONL-style schema. They are examples for indexing, not a live API. Keep each record as one JSON object per line when exporting to a JSONL file.
+
+{"id": "JIO-PLAN-349", "type": "prepaid_plan", "name": "₹349 daily data plan", "price_inr": 349, "validity": "28 days", "data": "2 GB/day", "voice": "As listed in live plan details", "sms": "As listed in live plan details", "5g": "Unlimited 5G shown; eligible device and coverage required", "status": "catalogue snapshot; verify live"}
+
+{"id": "JIO-PLAN-3599", "type": "annual_plan", "name": "₹3599 annual plan", "price_inr": 3599, "validity": "365 days", "data": "2.5 GB/day", "voice": "As listed in live plan details", "sms": "As listed in live plan details", "5g": "Unlimited 5G shown; eligible device and coverage required", "status": "catalogue snapshot; verify live"}
+
+{"id": "JIO-DATA-55", "type": "data_addon", "name": "₹55 data pack", "price_inr": 55, "validity": "3 days", "data": "3 GB", "requirements": "Check base-plan requirements", "status": "catalogue snapshot; verify live"}
+
+{"id": "JIO-DATA-111", "type": "special_data_pack", "name": "Flexi Youth and Gaming", "price_inr": 111, "validity": "28 days", "data": "5 GB", "status": "catalogue snapshot; verify live"}
+
+{"id": "JIO-VOICE-448", "type": "voice_only", "name": "₹448 voice-only plan", "price_inr": 448, "validity": "84 days", "voice": "Unlimited voice", "data": "Do not assume data included", "status": "catalogue snapshot; verify live"}
+
+{"id": "JIO-5G-ELIGIBILITY", "type": "policy", "name": "Unlimited 5G eligibility", "plan_requirement": "₹349 or above with 2 GB/day, per Jio FAQ snapshot", "device_requirement": "5G-compatible device", "coverage_requirement": "Jio True 5G coverage area", "status": "verify current FAQ"}
+
+{"id": "JIO-FIBER-SPEED", "type": "broadband_info", "name": "JioFiber speed bands", "speed_bands": ["30–100 Mbps", "100–300 Mbps", "300–1000 Mbps"], "status": "public page snapshot; address availability applies"}
+
+{"id": "JIO-IR-VALIDITY", "type": "international_roaming", "name": "Prepaid IR pack duration options", "durations_days": [1, 2, 7, 10, 14, 21, 28, 30], "status": "country and pack dependent"}
+
+11.1 Recommended database fields
+
+Field
+
+Purpose
+
+Example
+
+record_id
+
+Unique identifier
+
+JIO-FAQ-001
+
+record_type
+
+Plan, voucher, policy, troubleshooting, FAQ
+
+prepaid_plan
+
+title
+
+Short searchable title
+
+Unlimited 5G eligibility
+
+user_intent
+
+Likely customer question
+
+check_5g_eligibility
+
+question_variants
+
+Alternative user phrasings
+
+Can I get 5G? / Is my plan eligible?
+
+answer
+
+Approved response text
+
+Eligibility explanation
+
+price_inr
+
+Numeric price when applicable
+
+349
+
+validity
+
+Plan/voucher validity
+
+28 days
+
+benefits
+
+Voice/data/SMS/OTT details
+
+2 GB/day
+
+eligibility
+
+Device, plan, region or account conditions
+
+5G phone + coverage
+
+source_url
+
+Authoritative source
+
+https://www.jio.com/...
+
+last_verified
+
+Date checked
+
+2026-12-15
+
+confidence
+
+Verified / conditional / needs review
+
+conditional
+
+tags
+
+Search terms
+
+recharge, 5G, data, prepaid
+
+12. Glossary
+
+Term
+
+Meaning
+
+Prepaid
+
+Customer pays in advance through recharge vouchers.
+
+Postpaid
+
+Customer uses service and pays a bill for a billing cycle.
+
+Validity
+
+Duration for which a plan or voucher benefit is available.
+
+Daily quota
+
+High-speed data allowance that refreshes each day under the plan rules.
+
+Data booster
+
+Add-on voucher that supplies additional data.
+
+Top-up
+
+Recharge that adds monetary balance, where supported.
+
+FUP
+
+Fair Usage Policy; conditions that apply after a stated usage threshold.
+
+OTT
+
+Over-the-top streaming or digital content service.
+
+ISD
+
+International Subscriber Dialling; calls from India to overseas destinations.
+
+IR
+
+International Roaming; use of a mobile service outside the home country.
+
+MNP
+
+Mobile Number Portability; moving a number between operators.
+
+5G
+
+Fifth-generation mobile network technology.
+
+Mbps
+
+Megabits per second, a measure of data-transfer speed.
+
+GB
+
+Gigabyte, a unit used for data allowance.
+
+KYC
+
+Know Your Customer identity verification process.
+
+13. Source register and verification notes
+
+Source
+
+URL
+
+Used for
+
+Jio prepaid plan catalogue
+
+https://www.jio.com/selfcare/plans/
+
+Plan categories and examples of prices, validity and benefits.
+
+Jio prepaid plan list
+
+https://www.jio.com/selfcare/plans/mobility/prepaid-plans-list/
+
+Current plan categories and selected catalogue entries.
+
+Jio Unlimited 5G FAQ
+
+https://www.jio.com/help/faq/mobile/jio-true-5g/new-unlimited-plans/do-i-get-unlimited-5g-in-my-prepaid-mobile-plan/
+
+Prepaid plan, handset and coverage eligibility.
+
+Jio Data Add-On FAQ
+
+https://www.jio.com/help/faq/mobile/prepaid-offerings/4g-data-voucher/how-do-i-recharge-my-4g-data-voucher/
+
+Data add-on purchase channels and payment methods.
+
+Jio International Roaming FAQ
+
+https://www.jio.com/help/faq/mobile/international-services/prepaid-ir-pack-%26-pricing/
+
+IR pack durations, data-only options and expiry behaviour.
+
+JioFiber plan page
+
+https://www.jio.com/selfcare/plans/fiber/
+
+Broadband plan duration and advertised speed bands.
+
+Jio mobile FAQ
+
+https://www.jio.com/help/faq/mobile/
+
+General mobile-service FAQs and service updates.
+
+Jio online recharge
+
+https://www.jio.com/selfcare/recharge/
+
+Online recharge process.
+
+Dataset maintenance recommendation: re-check the official catalogue monthly, and immediately before any production chatbot release. Store a last_verified date on every plan record. Do not hard-code a price into an answer unless the live catalogue confirms it for the customer's number. For uncertain or account-specific questions, direct the customer to MyJio or official Jio support.
